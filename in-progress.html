@@ -3,9 +3,37 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=work.html">
-    <title>Work | Coco Zhou</title>
-    <script>window.location.replace("work.html" + window.location.hash);</script>
+    <meta name="description" content="Urban design work in progress by Coco Zhou, including a resilience studio in Jacksonville, Florida.">
+    <title>In progress | Coco Zhou</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500&family=Inter:wght@400;500;600&family=Libre+Bodoni:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20261105-direct-scroll">
+    <link rel="stylesheet" href="atmosphere.css?v=20261105-translucent-cards-70">
   </head>
-  <body><p>Find the completed projects in <a href="work.html">Work</a>.</p></body>
+  <body class="work-page in-progress-page">
+    <a class="skip-link" href="#main-content">Skip to projects</a>
+    <header class="site-header">
+      <a class="wordmark" href="work.html" aria-label="Go to work">Coco Zhou</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation menu"><span></span><span></span></button>
+      <nav id="site-navigation" class="site-navigation" aria-label="Main navigation">
+        <a href="work.html">Work</a><a href="in-progress.html" aria-current="page">In progress</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main id="main-content" class="gallery-page">
+      <div class="gallery-context section-shell">
+        <div class="gallery-heading"><h1 class="eyebrow">In progress / 2026</h1><a class="gallery-switch" href="work.html">Selected work <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <section class="project-rail" tabindex="0" aria-label="In-progress project gallery">
+        <article class="gallery-project project-wide">
+          <a href="project-jacksonville-resilience.html" class="gallery-project-link">
+            <figure class="project-media"><img src="assets/jacksonville-resilience-cover.png" alt="Tree-lined Jacksonville street with the title Implementing Resilience in Jacksonville, FL" width="843" height="572"><figcaption>01 / Jacksonville, FL</figcaption></figure>
+            <div class="project-copy"><h2>Resilience in Jacksonville Urban Design Project</h2><p>A Penn urban design studio exploring how open spaces and creeks can support resilience in downtown Jacksonville.</p><span>Explore project</span></div>
+          </a>
+        </article>
+      </section>
+    </main>
+    <script src="script.js?v=20261105-direct-restored" defer></script>
+    <script src="atmosphere-flow.js?v=20261105-neutral-glass" defer></script>
+  </body>
 </html>
