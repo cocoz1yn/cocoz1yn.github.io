@@ -3,24 +3,34 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="An in-progress project by Coco Zhou proposing an explainable, web-based AI agent for data center parcel suitability screening across the United States.">
+    <meta name="description" content="A parcel screening tool by Coco Zhou that generates PDF reports for potential data center sites. Watch the demo and view the presentation.">
     <title>Data Center Parcel Suitability Agent | Coco Zhou</title>
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500&family=Inter:wght@400;500;600&family=Libre+Bodoni:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261105-direct-scroll">
+    <link rel="stylesheet" href="style.css?v=20261130-project-media">
     <link rel="stylesheet" href="atmosphere.css?v=20261105-translucent-cards-70">
   </head>
-  <body class="proposal-page">
+  <body>
     <a class="skip-link" href="#main-content">Skip to project</a>
-    <header class="site-header"><a class="wordmark" href="work.html" aria-label="Go to work">Coco Zhou</a><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation menu"><span></span><span></span></button><nav id="site-navigation" class="site-navigation" aria-label="Main navigation"><a href="work.html">Work</a><a href="in-progress.html" aria-current="page">In progress</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+    <header class="site-header"><a class="wordmark" href="work.html" aria-label="Go to work">Coco Zhou</a><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation menu"><span></span><span></span></button><nav id="site-navigation" class="site-navigation" aria-label="Main navigation"><a href="work.html" aria-current="page">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
     <main id="main-content" class="section-shell project-detail-page">
-      <a class="project-detail-back" href="in-progress.html">Back to in progress</a>
+      <a class="project-detail-back" href="work.html">Back to work</a>
       <article class="project-detail">
-        <figure class="project-detail-visual"><img src="assets/data-center-suitability.svg" alt="Proposed workflow: select a parcel, assess four geospatial factors, and generate an evidence-based report"><figcaption>United States / 2026 / Proposed screening workflow</figcaption></figure>
+        <figure class="project-detail-visual">
+          <video controls playsinline preload="metadata" poster="assets/data-center-suitability-cover.jpg" aria-label="Parcel suitability agent demo">
+            <source src="assets/data-center-suitability-demo.mp4" type="video/mp4">
+            <a href="assets/data-center-suitability-demo.mp4">Open the demo video</a>
+          </video>
+          <figcaption>Project demo / 2026</figcaption>
+        </figure>
         <div class="project-detail-copy">
-          <p class="eyebrow">In progress / Geospatial AI</p>
-          <h1>Data Center Parcel Suitability Agent: An Explainable Web-Based Screening Tool</h1>
-          <p>This project proposes an AI-assisted, web-based tool for screening potential data center sites across the United States. Users will be able to select a parcel on a map and generate an explainable report outlining its suitability, strengths, concerns, and uncertainties.</p>
+          <p class="eyebrow">Geospatial AI</p>
+          <h1>Data Center Parcel Suitability Agent</h1>
+          <p>I built a web tool that screens potential data center sites. Users can enter an address or parcel number, or draw a boundary on the map. The tool checks flood exposure, distance to power plants, terrain, and proximity to homes and schools, then generates a PDF that explains the scores and summarizes the local rules it found.</p>
+          <div class="project-detail-links">
+            <a class="project-detail-link" href="assets/data-center-suitability-presentation.pdf" target="_blank" rel="noreferrer">View slides (PDF)</a>
+            <a class="project-detail-link" href="assets/data-center-suitability-presentation.pptx" download>Download slides (PPTX)</a>
+          </div>
         </div>
       </article>
     </main>

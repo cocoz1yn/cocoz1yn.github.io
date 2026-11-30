@@ -15,9 +15,9 @@ https://cocoz1yn.github.io/
 - `work.html`: selected work with project search and suggestions
 - `project-allentown-ndvi.html`: NDVI and vegetation cover in Allentown
 - `project-shooting-victim-visualization.html`: Philadelphia shooting-victim data visualization
-- `in-progress.html`: projects in development
-- `project-data-center-suitability.html`: parcel suitability agent proposal
-- `project-philadelphia-health-accessibility.html`: healthcare accessibility proposal
+- `in-progress.html`: compatibility redirect to Work
+- `project-data-center-suitability.html`: parcel screening agent demo and presentation
+- `project-philadelphia-health-accessibility.html`: PHL HealthGrid project and website link
 - `archive.html`: compatibility redirect from the retired Index page to Work
 - `about.html`: biography, skills, experience, and creative work
 - `contact.html`: contact links and CV

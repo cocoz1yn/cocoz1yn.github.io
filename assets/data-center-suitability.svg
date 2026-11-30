@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
-  <title id="title">Parcel suitability: proposed screening workflow</title>
+  <title id="title">Parcel suitability screening workflow</title>
   <desc id="desc">Flood exposure, power proximity, terrain, and community context contribute to an evidence-based parcel report.</desc>
   <rect width="800" height="500" fill="#c5c6c5"/>
   <g fill="none" stroke="#a08a81" stroke-width="1"><path d="M44 86H756M44 440H756"/><path d="M66 198H106M66 264H106M66 330H106M354 264H407M407 165V363M407 165H448M407 231H448M407 297H448M407 363H448"/></g>
-  <g font-family="Arial, sans-serif" fill="#595d66" font-size="12" letter-spacing="2"><text x="44" y="470">PHILADELPHIA / PROPOSED WORKFLOW</text></g>
+  <g font-family="Arial, sans-serif" fill="#595d66" font-size="12" letter-spacing="2"><text x="44" y="470">PARCEL SCREENING WORKFLOW</text></g>
   <g transform="translate(106 138)">
     <rect width="248" height="252" fill="#d7d7d6"/>
     <g fill="none" stroke="#b7b8bb"><path d="M0 55H248M0 130H248M0 201H248M57 0V252M143 0V252M215 0V252"/><path d="M0 252L248 0"/></g>

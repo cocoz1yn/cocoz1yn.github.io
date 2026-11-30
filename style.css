@@ -125,13 +125,15 @@ h1, h2, h3, p { margin-top: 0; }
 .project-detail-back:hover { color: var(--ink); }
 .project-detail { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: clamp(36px, 7vw, 100px); align-items: start; border-top: 1px solid var(--line); padding-top: 18px; }
 .project-detail-visual { aspect-ratio: 16 / 10; margin: 0; background: var(--surface); }
-.project-detail-visual img { width: 100%; height: 100%; object-fit: contain; }
+.project-detail-visual img, .project-detail-visual video { display: block; width: 100%; height: 100%; object-fit: contain; }
 .project-detail-visual figcaption { margin-top: 9px; color: var(--muted); font: 500 13px var(--font-label); }
 .project-detail-copy { max-width: 440px; padding-top: 6px; }
 .project-detail-copy h1 { margin: 12px 0 20px; font: 500 clamp(34px, 4vw, 58px)/1.02 var(--font-display); }
 .project-detail-copy > p:last-of-type { margin: 0; color: var(--muted); font-size: 16px; }
 .project-detail-link { display: inline-block; margin-top: 44px; border-bottom: 1px solid var(--ink); padding-bottom: 5px; font: 500 14px var(--font-label); }
 .project-detail-link:hover { border-color: var(--cinerous); color: var(--cinerous); }
+.project-detail-links { display: flex; flex-wrap: wrap; gap: 16px 20px; margin-top: 44px; }
+.project-detail-links .project-detail-link { margin-top: 0; }
 
 /* Proposed projects share the Work gallery and project detail structure. */
 .in-progress-page { height: auto; min-height: 100svh; overflow: visible; }
@@ -190,7 +192,7 @@ h1, h2, h3, p { margin-top: 0; }
   .project-detail { grid-template-columns: 1fr; gap: 32px; }
   .project-detail-copy h1 { font-size: 39px; }
   .proposal-sections { grid-template-columns: 1fr; gap: 32px; margin-top: 42px; }
-  .project-detail-link { margin-top: 32px; }
+  .project-detail-link, .project-detail-links { margin-top: 32px; }
   .contact-page { min-height: calc(100svh - 146px); padding: 17vh 0 10vh; }
   .contact-links { flex-wrap: wrap; margin: 52px 0 0; }
 }

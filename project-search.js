@@ -39,22 +39,6 @@ function projectSearchScore(project, query) {
     href: card.querySelector(".gallery-project-link").getAttribute("href"),
     label: "Selected work / " + card.querySelector("figcaption").textContent.split("/").slice(1).join("/").trim(),
   }));
-  projects.push(
-    {
-      title: "Data Center Parcel Suitability Agent: An Explainable Web-Based Screening Tool",
-      description: "An AI-assisted, web-based site screening tool that generates clear, explainable reports for potential data center locations.",
-      keywords: "data center infrastructure artificial intelligence AI agent GIS site suitability screening flood terrain power United States nationwide web reports",
-      href: "project-data-center-suitability.html",
-      label: "In progress / Geospatial AI",
-    },
-    {
-      title: "Mapping Health Accessibility in Philadelphia and Its Association with Socioeconomic Indicators",
-      description: "A planned interactive GIS platform exploring healthcare availability, neighborhood conditions, and potential gaps in access across Philadelphia.",
-      keywords: "health healthcare public health accessibility socioeconomic equity statistics spatial analysis Philadelphia",
-      href: "project-philadelphia-health-accessibility.html",
-      label: "In progress / Health accessibility",
-    }
-  );
 
   let matches = [];
   let activeIndex = -1;
